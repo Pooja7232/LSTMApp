@@ -448,18 +448,3 @@ elif page == "📊 Insights":
         fig2,
         use_container_width=True
     )
-
-st.markdown("---")
-
-st.markdown(
-"""
-<center>
-
-### 🚀 AI Sentiment Intelligence Platform
-
-Powered by LSTM • TensorFlow • Streamlit
-
-</center>
-""",
-unsafe_allow_html=True
-)
